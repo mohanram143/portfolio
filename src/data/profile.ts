@@ -9,9 +9,9 @@ export const profile = {
   valueProp:
     "I build scalable, responsive web applications with React, Node.js and MongoDB — and use modern AI-assisted workflows to ship them faster without cutting corners on code quality.",
   location: "India",
-  email: "TODO_EMAIL",
-  github: "TODO_GITHUB_URL",
-  linkedin: "TODO_LINKEDIN_URL",
+  email: "mohanrampbt2002@gmail.com",
+  github: "https://github.com/mohanram143",
+  linkedin: "https://www.linkedin.com/in/mohan-ram-055342314/",
   resumeUrl: "TODO_RESUME_PDF_URL",
 };
 
